@@ -1,5 +1,5 @@
 {
-  "updated_at_npt": "2026-12-10 12:47:13",
+  "updated_at_npt": "2026-12-10 12:47:14",
   "sent_alerts": [
     "2026-11-27|BHL|BUY",
     "2026-11-27|EHPL|SELL",
@@ -98,6 +98,7 @@
     "2026-12-10|NUBL|BUY",
     "2026-12-10|SIFC|BUY",
     "2026-12-10|SIGS3|SELL",
-    "2026-12-10|SINDU|SELL"
+    "2026-12-10|SINDU|SELL",
+    "2026-12-10|SMB|BUY"
   ]
 }
