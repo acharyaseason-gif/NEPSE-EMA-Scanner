@@ -1,32 +1,7 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "alerted": [],
   "alerted_symbols": [
-    "AVYAN",
-    "BARUN",
-    "BNL",
-    "BNT",
-    "CORBL",
-    "CSY",
-    "CYCL",
-    "DHEL",
-    "GMFBS",
-    "H8020",
-    "HATHY",
-    "JFL",
-    "MABEL",
-    "MKCL",
-    "MKHL",
-    "NFS",
-    "NRIC",
-    "RADHI",
-    "RHPL",
-    "RURU",
-    "SICL",
-    "SMPDA",
-    "SPL",
-    "TRH",
-    "UNHPL",
-    "USHL"
+    "CHCL"
   ]
 }
