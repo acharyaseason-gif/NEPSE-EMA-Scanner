@@ -1,5 +1,5 @@
 {
-  "updated_at_npt": "2026-12-15 12:39:30",
+  "updated_at_npt": "2026-12-15 12:39:32",
   "sent_alerts": [
     "2026-11-27|BHL|BUY",
     "2026-11-27|EHPL|SELL",
@@ -129,6 +129,7 @@
     "2026-12-15|NABIL|SELL",
     "2026-12-15|OHL|SELL",
     "2026-12-15|PRIN|SELL",
-    "2026-12-15|RSML|SELL"
+    "2026-12-15|RSML|SELL",
+    "2026-12-15|RSY2|SELL"
   ]
 }
