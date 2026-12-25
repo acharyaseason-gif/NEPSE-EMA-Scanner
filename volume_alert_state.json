@@ -1,35 +1,7 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "alerted": [],
   "alerted_symbols": [
-    "ALICL",
-    "ANLB",
-    "BNHC",
-    "CIT",
-    "CLI",
-    "CZBIL",
-    "ENL",
-    "HLBSL",
-    "JBLB",
-    "JFL",
-    "KBL",
-    "KPCL",
-    "NABBC",
-    "NHPC",
-    "NIL",
-    "NIMB",
-    "NLIC",
-    "NMFBS",
-    "PRVU",
-    "RBBF40",
-    "RLEL",
-    "RNLI",
-    "SAHAS",
-    "SINDU",
-    "SKHEL",
-    "SMB",
-    "TRH",
-    "ULBSL",
-    "UNHPL"
+    "ALICL"
   ]
 }
